@@ -106,8 +106,7 @@
             compatible = "zmk,behavior-tap-dance";
             label = "WIN_LEFT_ARROW";
             #binding-cells = <0>;
-            bindings = <&kp LG(LEFT)>, <&kp LC(LG(LEFT))>;
-
+            bindings = <&mt LG(LC(LEFT_ARROW)) LG(LEFT)>;
             tapping-term-ms = <500>;
         };
 
@@ -115,8 +114,7 @@
             compatible = "zmk,behavior-tap-dance";
             label = "WIN_RIGHT_ARROW";
             #binding-cells = <0>;
-            bindings = <&kp LG(RIGHT)>, <&kp LC(LG(RIGHT))>;
-
+            bindings = <&mt LG(LC(RIGHT)) LG(RIGHT)>;
             tapping-term-ms = <500>;
         };
     };
