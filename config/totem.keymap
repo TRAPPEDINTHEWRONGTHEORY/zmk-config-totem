@@ -143,13 +143,13 @@
         previous_tab {
             bindings = <&kp LC(LS(TAB))>;
             key-positions = <6 7>;
-            layers = <3 4>;
+            layers = <3 4 0>;
         };
 
         next_tab {
             bindings = <&kp LC(TAB)>;
             key-positions = <7 8>;
-            layers = <3 4>;
+            layers = <3 4 0>;
         };
 
         alt_F_and_back-to-base {
