@@ -227,7 +227,7 @@
 
         num_layer {
             bindings = <
-           &esc_and_nums 0 ESCAPE    &capslock_and_characters 0 CAPSLOCK  &kp LS(LG(S))      &kp LC(LS(ESC))      &kp LC(F1)              &trans              &trans                  &mt LEFT_BRACE LEFT_BRACKET  &mt RIGHT_BRACE RIGHT_BRACKET  &mt DOUBLE_QUOTES SQT
+           &esc_and_nums 0 ESCAPE    &kp LS(LG(S))      &capslock_and_characters 0 CAPSLOCK  &kp LC(LS(ESC))      &kp LC(F1)              &trans              &trans                  &mt LEFT_BRACE LEFT_BRACKET  &mt RIGHT_BRACE RIGHT_BRACKET  &mt DOUBLE_QUOTES SQT
            &mt EXCLAMATION NUMBER_1  &mt AT_SIGN NUMBER_2                 &mt HASH NUMBER_3  &mt DOLLAR NUMBER_4  &mt PERCENT NUMBER_5    &mt CARET NUMBER_6  &mt AMPERSAND NUMBER_7  &mt ASTERISK NUMBER_8        &mt LEFT_PARENTHESIS NUMBER_9  &mt RIGHT_PARENTHESIS NUMBER_0
 &kp TILDE  &kp F2                    &mt LA(F4) F4                        &kp F5             &kp F10              &kp F11                 &mt UNDER MINUS     &mt EQUAL PLUS          &mt LESS_THAN COMMA          &mt GREATER_THAN PERIOD        &mt QUESTION SLASH              &trans
                                                                           &trans             &trans               &trans                  &trans              &trans                  &trans
